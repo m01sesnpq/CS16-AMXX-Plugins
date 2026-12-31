@@ -1,0 +1,109 @@
+# Pega Bandeira (Capture The Flag) - Counter-Strike 1.6
+
+## Sobre o modo de jogo
+
+O Pega Bandeira (CTF - Capture The Flag) é um dos modos clássicos e mais divertidos do Counter-Strike 1.6, transformando o tradicional confronto entre Terroristas e Contra-Terroristas em uma disputa estratégica pela captura da bandeira inimiga.
+
+Cada equipe possui uma base e uma bandeira. O objetivo é invadir o território adversário, roubar sua bandeira e transportá-la até a própria base, enquanto os companheiros defendem a bandeira do time.
+
+O modo combina ação, velocidade, estratégia, trabalho em equipe e muita habilidade de movimentação.
+
+## Como jogar
+
+- Invada a base adversária e capture a bandeira inimiga.
+- Retorne à sua base para marcar pontos.
+- Proteja a bandeira da sua equipe.
+- Intercepte os inimigos que tentam fugir com sua bandeira.
+- Utilize rotas alternativas, saltos e movimentação avançada para superar os adversários.
+
+## Movimentação e habilidade
+
+O CTF é conhecido por suas disputas rápidas, nas quais técnicas como Bunnyhop (BHOP), Strafe e saltos avançados podem fazer a diferença.
+
+Jogadores experientes utilizam essas técnicas para ganhar velocidade, atravessar obstáculos, escapar de perseguidores e alcançar a base adversária.
+
+A disponibilidade de Bunnyhop automático, movimentos especiais e captura no ar depende das configurações e da versão utilizada no servidor.
+
+## Duas versões disponíveis
+
+### Com captura da bandeira voando
+Permite pegar a bandeira enquanto o jogador está no ar, favorecendo jogadas rápidas, saltos e movimentações avançadas.
+
+### Sem captura da bandeira voando
+Impede que a bandeira seja capturada enquanto o jogador está no ar, exigindo maior precisão e controle na aproximação.
+
+As duas versões são disponibilizadas em código-fonte (.sma) e compilado (.amxx).
+
+## Mapas clássicos e personalizados
+
+O modo CTF pode ser adaptado a mapas tradicionais do CS 1.6, como:
+
+- de_dust2
+- de_dust
+- de_inferno
+- de_nuke
+- de_train
+- de_aztec
+- cs_assault
+- cs_office
+
+Também existem mapas personalizados desenvolvidos especialmente para o Pega Bandeira, com bases, rotas alternativas, plataformas, rampas e obstáculos voltados para movimentação rápida e disputas pela bandeira.
+
+A compatibilidade depende da configuração das posições das bandeiras e dos recursos disponíveis no servidor.
+
+## Comunidade e legado
+
+O Pega Bandeira faz parte da história dos servidores personalizados de Counter-Strike 1.6.
+
+Mesmo após tantos anos, o CS 1.6 continua reunindo comunidades dedicadas, jogadores veteranos e servidores que preservam modos clássicos, mapas personalizados e técnicas de movimentação como Bunnyhop e Strafe.
+
+Este projeto busca preservar e compartilhar esse estilo de jogo com a comunidade.
+
+## Arquivos
+
+- Código-fonte Pawn (.sma)
+- Plugin compilado AMX Mod X (.amxx)
+- Versão com captura no ar
+- Versão sem captura no ar
+
+## Instalação
+
+1. Escolha uma das duas versões.
+2. Copie o arquivo .amxx para addons/amxmodx/plugins/.
+3. Adicione o nome do arquivo em addons/amxmodx/configs/plugins.ini.
+4. Configure os mapas e as posições das bandeiras conforme os requisitos do plugin.
+5. Reinicie o servidor ou carregue o plugin.
+
+Não ative as duas versões simultaneamente se implementarem o mesmo modo de jogo.
+
+## Créditos
+
+Organização e disponibilização: ExodroN
+
+Counter-Strike 1.6 / AMX Mod X / Pawn
+
+Preserve os créditos e licenças dos autores originais e de eventuais códigos de terceiros utilizados no projeto.
+
+## Créditos e desenvolvimento
+
+**Plugin original:** Just Capture The Flag (jCTF)  
+**Autor original:** Digi (Hunter-Digital)  
+**Modificações e adaptações:** ExodroN  
+**Jogo:** Counter-Strike 1.6  
+**Plataforma:** AMX Mod X / Pawn
+
+Este projeto é uma versão modificada do clássico
+Just Capture The Flag (jCTF), desenvolvido
+originalmente por Digi (Hunter-Digital).
+
+A versão disponibilizada por ExodroN possui
+duas variantes de jogabilidade:
+
+- Com captura voando: permite capturar a bandeira
+  enquanto o jogador está no ar.
+
+- Sem captura voando: exige que o jogador não
+  esteja no ar para realizar a captura.
+
+O objetivo é preservar e disponibilizar
+essas adaptações para a comunidade de CS 1.6.
