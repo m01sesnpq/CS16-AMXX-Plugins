@@ -1,5 +1,3 @@
-Versão que permite capturar a bandeira enquanto o jogador está no ar.
-
 # jCTF - Com Captura Voando
 
 Versão modificada do clássico Just Capture The Flag
@@ -19,8 +17,9 @@ Bunnyhop (BHOP), Strafe e saltos avançados.
 - RCT_SERVIDOR_2023.sma - Código-fonte
 - RCT_SERVIDOR_2023.amxx - Plugin compilado
 
+
 ## Créditos
 
-Autor original: Digi (Hunter-Digital)
-Modificações: ExodroN
-Plataforma: AMX Mod X / Counter-Strike 1.6
+- **Autor original:** Digi (Hunter-Digital)
+- **Modificações:** ExodroN
+- **Plataforma:** AMX Mod X / Counter-Strike 1.6
